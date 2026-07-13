@@ -7,6 +7,12 @@ The indicator is a real desktop overlay, not an OBS scene/source overlay. It
 will not appear in normal OBS window/game captures, but full-display capture can
 include it because the overlay is genuinely visible on the desktop.
 
+## Preview
+
+![Huge Red Dot REC overlay preview](docs/screenshots/overlay-preview.png)
+
+![OBS Scripts settings preview](docs/screenshots/settings-preview.png)
+
 ## Requirements
 
 - OBS Studio with Lua scripting enabled

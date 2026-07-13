@@ -20,6 +20,19 @@ include it because the overlay is genuinely visible on the desktop.
 - LuaJIT FFI, which is what OBS's Lua scripting runtime normally uses
 - Runtime libraries: X11, XRandR, XFixes, and Cairo
 
+On Debian, Ubuntu, or Pop!_OS, install the expected packages with:
+
+```sh
+make install-deps
+```
+
+This runs `sudo apt-get update` and installs `obs-studio`, `luajit`, `libx11-6`,
+`libxrandr2`, `libxfixes3`, and `libcairo2`. Skip it if those are already
+installed or if you use OBS from Flatpak, Snap, or another package source; in
+that case, install the equivalent runtime libraries for your system. The
+standalone `luajit` package is used by `make check`; OBS uses its own Lua
+runtime when loading the script.
+
 Wayland, macOS, and Windows are not supported by this Lua-only implementation.
 Standard OBS Lua can observe recording/streaming state, but it cannot create
 native transparent click-through desktop windows on those platforms without a

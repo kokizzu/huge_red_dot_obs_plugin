@@ -1,10 +1,10 @@
-SCRIPT := huge-red-dot-rec.lua
+SCRIPT := huge_red_dot.lua
 OBS_SCRIPTS_DIR ?= $(HOME)/.config/obs-studio/scripts
 
 .PHONY: check install uninstall print-install-path
 
 check:
-	luajit -b $(SCRIPT) /tmp/huge-red-dot-rec.ljbc
+	luajit -b $(SCRIPT) /tmp/huge_red_dot.ljbc
 	luajit tests/load-script.lua
 	DISPLAY= luajit tests/backend-load.lua
 

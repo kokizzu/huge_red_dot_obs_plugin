@@ -20,7 +20,7 @@ local config = {
 }
 
 local function log(level, message)
-	obs.script_log(level, "[huge-red-dot-rec] " .. message)
+	obs.script_log(level, "[huge_red_dot] " .. message)
 end
 
 local function safe_call(context, fn)
@@ -77,7 +77,7 @@ local function setup_ffi()
 		error("LuaJIT FFI is not available in this OBS Lua runtime")
 	end
 
-	if not rawget(_G, "__huge_red_dot_rec_ffi_loaded") then
+	if not rawget(_G, "__huge_red_dot_ffi_loaded") then
 		ffi.cdef[[
 typedef struct _XDisplay Display;
 typedef struct Visual Visual;
@@ -208,7 +208,7 @@ void cairo_text_extents(cairo_t *cr, const char *utf8, cairo_text_extents_t *ext
 void cairo_move_to(cairo_t *cr, double x, double y);
 void cairo_text_path(cairo_t *cr, const char *utf8);
 ]]
-		_G.__huge_red_dot_rec_ffi_loaded = true
+		_G.__huge_red_dot_ffi_loaded = true
 	end
 
 	X11 = X11 or load_library({"X11", "libX11.so.6"})

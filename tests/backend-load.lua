@@ -47,7 +47,7 @@ function obslua.obs_data_get_int(_, key)
 	return values[key] or 0
 end
 
-dofile("huge-red-dot-rec.lua")
+dofile("huge_red_dot.lua")
 script_update({})
 
 local message = table.concat(logged_errors, "\n")

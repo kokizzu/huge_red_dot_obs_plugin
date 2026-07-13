@@ -96,7 +96,7 @@ end
 
 function obslua.obs_property_list_add_string() end
 
-dofile("huge-red-dot-rec.lua")
+dofile("huge_red_dot.lua")
 
 assert(type(script_description()) == "string")
 assert(script_description():find("red dot", 1, true))

@@ -33,7 +33,7 @@ Install the script into the default OBS scripts directory:
 make install
 ```
 
-Installation note: `make install` copies `huge-red-dot-rec.lua` to
+Installation note: `make install` copies `huge_red_dot.lua` to
 `~/.config/obs-studio/scripts/`. OBS does not always auto-enable newly copied
 scripts, so open `Tools` -> `Scripts`, press `+`, and select the installed file
 once. You can print the exact path with:
@@ -55,7 +55,7 @@ Set `OBS_SCRIPTS_DIR` if your OBS profile uses a different scripts directory.
 1. Open OBS.
 2. Go to `Tools` -> `Scripts`.
 3. Press `+`.
-4. Select `huge-red-dot-rec.lua` from this repository.
+4. Select `huge_red_dot.lua` from this repository.
 5. Keep `Enabled`, `Show while recording`, and `Show while streaming` checked.
 
 The overlay appears automatically when recording or streaming starts and
